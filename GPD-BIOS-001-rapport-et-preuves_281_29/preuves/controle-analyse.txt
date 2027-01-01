@@ -1,0 +1,27 @@
+FFS 572 guids 448
+etat Counter({'différent': 376, 'identique': 196}) uniques modif 279
+format_brut Counter({'différent': 376, 'identique': 196}) uniques modif 279
+PE-TE 489 guids 383
+etat_image Counter({'différent': 349, 'identique': 140}) uniques modif 259
+etat_code Counter({'différent': 343, 'identique': 146}) uniques modif 255
+normalise Counter({'différent': 273, 'identique': 216}) uniques modif 220
+relocs non normalisées 0
+ACPI 80 sommes non nulles [('FIDT A M I', 214, 185)]
+composants Counter({('usbc-controller-firmware', 'identique'): 8, ('secure-boot-keys', 'différent'): 4, ('option-rom', 'identique'): 3, ('amd-microcode', 'différent'): 2, ('embedded-controller-firmware', 'différent'): 1})
+PSP racine Counter({('28', 'différent'): 25, ('30', 'différent'): 25, ('28', 'identique'): 19, ('30', 'identique'): 19, ('29', 'identique'): 16, ('31', 'identique'): 16, ('29', 'différent'): 4, ('31', 'différent'): 4})
+Management SMU microcode différent 596080 596992
+Mini-SMU différent 684128 684128
+SMU firmware différent 393216 393216
+SMU firmware 2 différent 131072 131072
+MP5 firmware différent 181760 181760
+SPD Counter({('225', True): 42, ('229', True): 42, ('229', False): 4})
+unique SPD 225 12
+unique SPD 229 14
+AGESA [('225', 'AmdSmbiosDxe', '0x023A8163'), ('225', 'AmdVersionDxe', '0x023A9EE7'), ('225', 'AmdPbsSetupDxe', '0x02400D1B'), ('225', 'AmdVersionPei', '0x02A82033'), ('225', 'AmdVersionPei', '0x030410E7'), ('229', 'AmdSmbiosDxe', '0x023F6A63'), ('229', 'AmdVersionDxe', '0x023F87E7'), ('229', 'AmdPbsSetupDxe', '0x0244F6FB'), ('229', 'AmdVersionPei', '0x02AD1513'), ('229', 'AmdVersionPei', '0x03090B91')]
+ACPI final Counter({'identique': 77, 'différent': 4})
+defauts [('225', 'Active Memory Timing Settings', 'Auto'), ('225', 'Maximum Memory Data Clock Speed', 'Auto'), ('229', 'Active Memory Timing Settings', 'Auto'), ('229', 'Maximum Memory Data Clock Speed', '7500MT/S')]
+meme profil six indices 39
+Inventaires terminés.
+Contrôles de cohérence internes OK
+Décompressions vérifiées avec Python 80
+GUID FFS vérifiés en relisant les en-têtes 1144

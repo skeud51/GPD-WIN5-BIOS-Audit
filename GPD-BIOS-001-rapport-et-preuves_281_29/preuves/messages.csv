@@ -1,0 +1,19 @@
+﻿bios;niveau;code;message
+225;info;ADDR-003;The image holds copies of 1 volume, 300000h bytes apart
+225;info;PSP-002;Skipping already added item at D1000h: PSP NVRAM
+225;info;PSP-002;Skipping already added item at F1000h: Replay-protected NVRAM
+225;info;PSP-002;Skipping already added item at 133000h: ISH directory table
+225;info;PSP-002;Skipping already added item at 134000h: ISH directory table
+225;warning;IMG-012;1 volume without executables is not covered by any known hash or signature, at base 1000090h
+225;info;PSP-002;Skipping already added item at 19B0000h: BIOS NV storage (0:2)
+225;info;PSP-002;Skipping already added item at 19C0000h: BIOS NV storage (0:1)
+225;info;PSP-002;Skipping already added item at 19E0000h: BIOS NV storage
+229;info;ADDR-003;The image holds copies of 1 volume, 300000h bytes apart
+229;info;PSP-002;Skipping already added item at D1000h: PSP NVRAM
+229;info;PSP-002;Skipping already added item at F1000h: Replay-protected NVRAM
+229;info;PSP-002;Skipping already added item at 133000h: ISH directory table
+229;info;PSP-002;Skipping already added item at 134000h: ISH directory table
+229;warning;IMG-012;1 volume without executables is not covered by any known hash or signature, at base 1000090h
+229;info;PSP-002;Skipping already added item at 19B0000h: BIOS NV storage (0:2)
+229;info;PSP-002;Skipping already added item at 19C0000h: BIOS NV storage (0:1)
+229;info;PSP-002;Skipping already added item at 19E0000h: BIOS NV storage

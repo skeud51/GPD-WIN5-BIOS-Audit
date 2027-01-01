@@ -1,0 +1,49 @@
+﻿bios;recherche;codage;occurrences;offsets;modules
+225;WinRE;ascii;0;;
+225;WinRE;utf-16le;0;;
+225;Winre.wim;ascii;0;;
+225;Winre.wim;utf-16le;0;;
+225;Windows Recovery;ascii;0;;
+225;Windows Recovery;utf-16le;0;;
+225;ReAgent.xml;ascii;0;;
+225;ReAgent.xml;utf-16le;0;;
+225;RecoverySequence;ascii;0;;
+225;RecoverySequence;utf-16le;0;;
+225;winload.efi;ascii;0;;
+225;winload.efi;utf-16le;0;;
+225;bootmgfw.efi;ascii;0;;
+225;bootmgfw.efi;utf-16le;1;0x022947A2;Bds
+225;BootNext;ascii;0;;
+225;BootNext;utf-16le;11;0x0206E9F2 0x02294DC2 0x0253A336 0x0266D9B2 0x0281B1A6 0x029BAF3D 0x029CDC42 0x029CDC93 0x029CDCC0 0x029CDCE6 0x029CDD03;HttpBootDxe | Bds | FmpCapsuleUpdate | NvramSmm | NvramDxe | AMITSE | AMITSE | AMITSE | AMITSE | AMITSE | AMITSE
+225;ResetSystem;ascii;1;0x025E702E;ResetSystemRuntimeDxe
+225;ResetSystem;utf-16le;3;0x025E7A72 0x02A21376 0x02FE042A;ResetSystemRuntimeDxe | ResetSystemPei | ResetSystemPei
+225;OsIndications;ascii;0;;
+225;OsIndications;utf-16le;11;0x0229333A 0x02294DDA 0x0253A2BE 0x02597C76 0x0266DA62 0x0266DA92 0x026C8D5E 0x0281B256 0x0281B286 0x029BAF55 0x029BC005;Bds | Bds | FmpCapsuleUpdate | ReFlash | NvramSmm | NvramSmm | AmdPspRomArmor3Smm | NvramDxe | NvramDxe | AMITSE | AMITSE
+225;7500MT/S;ascii;0;;
+225;7500MT/S;utf-16le;1;0x023E4383;CbsSetupDxeSTXH
+225;8000MT/S;ascii;0;;
+225;8000MT/S;utf-16le;1;0x023E4396;CbsSetupDxeSTXH
+229;WinRE;ascii;0;;
+229;WinRE;utf-16le;0;;
+229;Winre.wim;ascii;0;;
+229;Winre.wim;utf-16le;0;;
+229;Windows Recovery;ascii;0;;
+229;Windows Recovery;utf-16le;0;;
+229;ReAgent.xml;ascii;0;;
+229;ReAgent.xml;utf-16le;0;;
+229;RecoverySequence;ascii;0;;
+229;RecoverySequence;utf-16le;0;;
+229;winload.efi;ascii;0;;
+229;winload.efi;utf-16le;0;;
+229;bootmgfw.efi;ascii;0;;
+229;bootmgfw.efi;utf-16le;1;0x022E17C2;Bds
+229;BootNext;ascii;0;;
+229;BootNext;utf-16le;11;0x0206EA72 0x022E1DE2 0x02588F66 0x026BB862 0x0286965E 0x02A09F9D 0x02A1CCA2 0x02A1CCF3 0x02A1CD20 0x02A1CD46 0x02A1CD63;HttpBootDxe | Bds | FmpCapsuleUpdate | NvramSmm | NvramDxe | AMITSE | AMITSE | AMITSE | AMITSE | AMITSE | AMITSE
+229;ResetSystem;ascii;1;0x0263691E;ResetSystemRuntimeDxe
+229;ResetSystem;utf-16le;3;0x02637362 0x02A703D6 0x0302FA54;ResetSystemRuntimeDxe | ResetSystemPei | ResetSystemPei
+229;OsIndications;ascii;0;;
+229;OsIndications;utf-16le;11;0x022E035A 0x022E1DFA 0x02588EEE 0x025E6B46 0x026BB912 0x026BB942 0x02716E0E 0x0286970E 0x0286973E 0x02A09FB5 0x02A0B065;Bds | Bds | FmpCapsuleUpdate | ReFlash | NvramSmm | NvramSmm | AmdPspRomArmor3Smm | NvramDxe | NvramDxe | AMITSE | AMITSE
+229;7500MT/S;ascii;0;;
+229;7500MT/S;utf-16le;1;0x02432D63;CbsSetupDxeSTXH
+229;8000MT/S;ascii;0;;
+229;8000MT/S;utf-16le;1;0x02432D76;CbsSetupDxeSTXH

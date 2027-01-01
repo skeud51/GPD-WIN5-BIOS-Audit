@@ -1,0 +1,15 @@
+﻿bios;objet;noeud;offset;donnee;contexte
+225;NVAR AmdSetup + 0x60;0.33.5.0.1.0.253.0.0.0.13;0x029541AC;0xffff;ff ff ff 00 00
+225;NVAR AmdSetup + 0x60;0.35.0.0.0.13;0x019C0678;0xffff;ff ff ff 00 00
+225;CbsSetupDxeSTXH;0.33.5.0.1.0.50.1;0x023D56EE;UID dans le code;44 0f b7 4b 60 b8 ff ff 00 00 66 44 3b c8 74 0d 41 b8 b1 a1 59 1c b2 03 48 8b cf ff d5 8a
+225;BctBaseSmmSTXH;0.33.5.0.1.0.181.1;0x026D370A;UID dans le code;44 0f b7 4b 60 b8 ff ff 00 00 66 44 3b c8 74 0d 41 b8 b1 a1 59 1c b2 03 48 8b cf ff d5 8a
+225;CbsSetupSmmSTXH;0.33.5.0.1.0.182.1;0x026D6F5A;UID dans le code;44 0f b7 4b 60 b8 ff ff 00 00 66 44 3b c8 74 0d 41 b8 b1 a1 59 1c b2 03 48 8b cf ff d5 8a
+229;NVAR AmdSetup + 0x60;0.33.5.0.1.0.253.0.0.0.13;0x029A31AC;0x1d4c;ff 4c 1d 00 00
+229;NVAR AmdSetup + 0x60;0.35.0.0.0.13;0x019C0678;0x1d4c;ff 4c 1d 00 00
+229;APCB 1C59A1B1;0.29.2.0.0.5;0x00576110;0x1d4c;b1 a1 59 1c 4c 1d 00 00
+229;APCB 1C59A1B1;0.29.4.0.0.5;0x0057C510;0x1d4c;b1 a1 59 1c 4c 1d 00 00
+229;APCB 1C59A1B1;0.31.2.0.0.5;0x00A76110;0x1d4c;b1 a1 59 1c 4c 1d 00 00
+229;APCB 1C59A1B1;0.31.4.0.0.5;0x00A7C510;0x1d4c;b1 a1 59 1c 4c 1d 00 00
+229;CbsSetupDxeSTXH;0.33.5.0.1.0.50.1;0x02424086;UID dans le code;44 0f b7 4b 60 b8 ff ff 00 00 66 44 3b c8 74 0d 41 b8 b1 a1 59 1c b2 03 48 8b cf ff d5 8a
+229;BctBaseSmmSTXH;0.33.5.0.1.0.181.1;0x02721876;UID dans le code;44 0f b7 4b 60 b8 ff ff 00 00 66 44 3b c8 74 0d 41 b8 b1 a1 59 1c b2 03 48 8b cf ff d5 8a
+229;CbsSetupSmmSTXH;0.33.5.0.1.0.182.1;0x0272520A;UID dans le code;44 0f b7 4b 60 b8 ff ff 00 00 66 44 3b c8 74 0d 41 b8 b1 a1 59 1c b2 03 48 8b cf ff d5 8a

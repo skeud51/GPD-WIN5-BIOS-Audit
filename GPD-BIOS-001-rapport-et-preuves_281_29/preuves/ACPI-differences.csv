@@ -1,0 +1,21 @@
+﻿table;operation;offset225;offset229;ancien;nouveau
+SSDT SECBIO;replace;0x4;0x4;76;7f
+SSDT SECBIO;replace;0x9;0x9;b5;5d
+SSDT SECBIO;replace;0x25;0x25;41;4a
+SSDT SECBIO;replace;0x2e;0x2e;48 04;41 05
+SSDT SECBIO;insert;0x48;0x48;;0d 5f 53 42 2e 49 53 50 31
+FIDT A M I;replace;0x31;0x31;35;39
+FIDT A M I;replace;0x4e;0x4e;35;39
+FIDT A M I;replace;0x50;0x50;e9;ea
+FIDT A M I;replace;0x53;0x53;16 12 28 30;0a 13 18 25
+SSDT AOD;replace;0x4;0x4;6d;66
+SSDT AOD;replace;0x9;0x9;25;c9
+SSDT AOD;replace;0x40;0x40;8d;86
+SSDT AOD;replace;0xc4;0xc4;89;82
+SSDT AOD;delete;0x1e8;0x1e8;5b 01 53 4d 4c 4f 00;
+SSDT AOD;replace;0x1f6;0x1ef;01;09
+SSDT ALIB;replace;0x4;0x4;b3;bc
+SSDT ALIB;replace;0x9;0x9;26;03
+SSDT ALIB;replace;0x25;0x25;8e 48;87 49
+SSDT ALIB;replace;0x2140;0x2140;4e 0a;47 0b
+SSDT ALIB;insert;0x2185;0x2185;;a2 08 93 41 31 35 38 0a 00
